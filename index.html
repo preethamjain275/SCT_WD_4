@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <!-- Using Google Fonts for a nice look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Using FontAwesome for simple icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main App Container -->
+    <div class="app-container">
+
+        <!-- Header Section -->
+        <header>
+            <h1>My Tasks</h1>
+            <!-- Button to change theme -->
+            <button id="theme-btn" class="theme-btn" onclick="changeTheme()">
+                <i class="fas fa-moon"></i>
+            </button>
+        </header>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <input type="text" id="task-input" placeholder="Type a task...">
+            <input type="datetime-local" id="task-date">
+            <button id="add-btn" onclick="addTask()">Add</button>
+        </div>
+
+        <!-- List Section -->
+        <ul id="task-list" class="task-list">
+            <!-- Tasks will appear here -->
+        </ul>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
